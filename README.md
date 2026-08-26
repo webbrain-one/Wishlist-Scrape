@@ -1,3 +1,5 @@
+
+
 # Wishlist Scrape
 This project aims to generate simple log files containing current prices on items from your
 wishlist (and their sum).
@@ -8,7 +10,7 @@ This project makes use of the following `python3` libs:
 + `re`
 + `json`
 + `datetime`
-+ `threadings`
++ `threading`
 + `sys`
 + `os`
 + `bs4`
